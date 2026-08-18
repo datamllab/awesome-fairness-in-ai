@@ -151,6 +151,7 @@ Fairness in AI (FAI) aims to build fair and unbiased AI/machine learning systems
 * [fairness-indicators: Tensorflow's Fairness Evaluation and Visualization Toolkit](https://github.com/tensorflow/fairness-indicators)
 * [scikit-fairness](https://github.com/koaning/scikit-fairness)
 * [Mitigating Gender Bias In Captioning System](https://github.com/CaptionGenderBias2020/Mitigating_Gender_Bias_In_Captioning_System_NIPS2020)
+* [Fair Code: Audits of biased vs. mitigated models across 7 real-world-style domains (criminal justice, hiring, lending, insurance, welfare, hospital readmission, tenant screening) with measured fairness metrics](https://github.com/yakew7/Fair-Code)
 
 
 ## Conferences
